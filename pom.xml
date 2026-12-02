@@ -3,7 +3,8 @@
     <parent>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>plugin</artifactId>
-        <version>2.12</version>
+        <version>4.51</version>
+        <relativePath />
     </parent>
     <artifactId>icescrum</artifactId>
     <version>1.1.7-SNAPSHOT</version>
@@ -18,13 +19,13 @@
     </licenses>
     <url>http://wiki.jenkins-ci.org/display/JENKINS/iceScrum+Plugin</url>
     <scm>
-        <connection>scm:git:git://github.com/jenkinsci/${project.artifactId}-plugin.git</connection>
+        <connection>scm:git:https://github.com/jenkinsci/${project.artifactId}-plugin.git</connection>
         <developerConnection>scm:git:git@github.com:jenkinsci/${project.artifactId}-plugin.git</developerConnection>
         <url>https://github.com/jenkinsci/${project.artifactId}-plugin</url>
         <tag>HEAD</tag>
     </scm>
     <properties>
-        <jenkins.version>1.642.3</jenkins.version>  <!-- which version of Jenkins is this plugin built against? -->
+        <jenkins.version>2.346.3</jenkins.version>  <!-- which version of Jenkins is this plugin built against? -->
     </properties>
     <repositories>
         <repository>
@@ -50,11 +51,4 @@
             <version>1.4</version>
         </dependency>
     </dependencies>
-    <developers>
-        <developer>
-            <id>vbarrier</id>
-            <name>Vincent Barrier</name>
-            <email>vbarrier@kagilum.com</email>
-        </developer>
-    </developers>
 </project>

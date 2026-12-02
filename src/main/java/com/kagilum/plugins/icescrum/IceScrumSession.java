@@ -29,7 +29,6 @@ import org.apache.commons.httpclient.auth.AuthScope;
 import org.apache.commons.httpclient.methods.GetMethod;
 import org.apache.commons.httpclient.methods.PostMethod;
 import org.apache.commons.httpclient.methods.StringRequestEntity;
-import org.kohsuke.stapler.HttpResponse;
 
 import java.io.IOException;
 import java.io.UnsupportedEncodingException;
